@@ -42,6 +42,6 @@ Kulgili, sirli, kinematografik. Sahnalar iloji boricha kulgili, hayajonli va zav
 ## Ishlab chiqarish eslatmalari
 
 - Seriyalar Google Flow'da yaratiladi. Flow o'zbekcha so'zlarni ba'zan noto'g'ri talaffuz qiladi, shuning uchun dialog bilan sinab ko'riladi, yomon chiqsa ovoz alohida qo'shiladi.
-- "Tit" signali Flow'da emas, tayyor audio fayldan montajda qo'shiladi.
+- "Tit" signali Flow'da emas, tayyor audio fayldan montajda qo'shiladi. Fayllar: [audio/](audio/README.md).
 - Tayyor klipning prompti qayta yuborilmaydi: avval qaysi klip tayyorligi tekshiriladi.
 - Kanon o'zgarsa, avval muallif tasdiqlaydi, keyin keyingi seriyalarga qo'llanadi.
