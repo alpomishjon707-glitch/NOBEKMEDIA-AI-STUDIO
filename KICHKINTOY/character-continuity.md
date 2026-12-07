@@ -19,6 +19,7 @@ Har klip promptini yozishdan oldin shu qoidalarni tekshiring. Maqsad: qahramonla
 - Kelajakdagi Nobek unga Ching-Chong-Kangu ismini bergan.
 - Birinchi va ikkinchi seriyada telepatik muloqot qiladi. Nobek uni quloqchin orqali tushunadi.
 - Uchinchi seriyadan, super kompyuter yaratishdan boshlab ovoz bilan gapira boshlaydi.
+- Shungacha aytgan gaplari ham telepatik holatda, og'zi qimirlamaydi. Bunga ikkinchi seriyadagi "Yordam, yordam, yordam, hozir portlaydi" va "Demak... ishlayapti.", hamda uchinchi seriya boshidagi jins savoliga javob kiradi.
 - Nafaqat Shahnozaning, butun insoniyatning ongini biladi. Odamlarni o'rganib bo'lgani uchun insoncha gapira va eshita oladi. Shu sababli "sen shuncha ma'lumotni qayerdan bilasan?" degan savolga javobi shu.
 
 ## Shahnoza
@@ -58,6 +59,5 @@ Nobekning qo'shnisi. Faqat nomi tilga olinadi, serialda ko'rinmaydi.
 
 ## Ochiq savollar (muallif hal qiladi)
 
-1. Kichkintoy uchinchi seriyadan (super kompyuter yaratishdan) ovoz bilan gapiradi, deb belgilandi. Lekin ikkinchi seriyada ("Yordam, yordam, yordam, hozir portlaydi", "Demak... ishlayapti.") va uchinchi seriyaning boshlanish klipida (jins savoli) u allaqachon gapiryapti. Bu qismlar telepatik ovozmi (Nobek va tomoshabin eshitadi) yoki oddiy ovozmi?
-2. README'da quloqchin "tarjima quloqchini" deb atalgan. Ssenariyda esa quloqchin Nobekka Kichkintoyni tushunish uchun kerak. README'dagi nom to'g'ri keladimi?
-3. Bitta seriya necha daqiqa bo'ladi?
+1. README'da quloqchin "tarjima quloqchini" deb atalgan. Ssenariyda esa quloqchin Nobekka Kichkintoyni tushunish uchun kerak. README'dagi nom to'g'ri keladimi?
+2. Bitta seriya necha daqiqa bo'ladi?
