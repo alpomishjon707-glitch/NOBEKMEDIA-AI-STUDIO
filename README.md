@@ -11,6 +11,16 @@ NOBEKMEDIA creates original music, cinematic AI-assisted videos, short-form soci
 - **Original Series** — recurring characters and connected stories, including the science-fiction comedy project **KICHKINTOY**.
 - **Digital Publishing** — platform-ready releases for YouTube and social media.
 
+## Project workspaces
+
+| Folder | Purpose |
+|---|---|
+| [AI-MUSIC](AI-MUSIC/README.md) | Original songs, lyrics, music prompts, production notes, and release information |
+| [AI-FILMS](AI-FILMS/README.md) | Film concepts, scripts, scene breakdowns, visual prompts, sound design, and exports |
+| [KICHKINTOY](KICHKINTOY/README.md) | Series bible, character continuity, episode planning, and marketing materials |
+
+Each workspace has its own README with a suggested folder structure and production workflow.
+
 ## Featured project: KICHKINTOY
 
 **KICHKINTOY (The Little Visitor)** is an original science-fiction comedy series from NOBEKMEDIA. The project follows Nobek and a small extraterrestrial visitor through humorous, mysterious, and cinematic adventures.
