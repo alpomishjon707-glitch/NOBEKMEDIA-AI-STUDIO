@@ -17,6 +17,8 @@ Har klip promptini yozishdan oldin shu qoidalarni tekshiring. Maqsad: qahramonla
 - Qo'lini qirsillatib (barmoq chertib) ko'zga ko'rinmas holatga keladi. Qishloq odamlaridan yashirinadi.
 - Jinsi haqida so'ralsa: "Bizda jins yo'q. Biz sizlardek ikki jinsli emasmiz. Biz bitta jinslimiz."
 - Kelajakdagi Nobek unga Ching-Chong-Kangu ismini bergan.
+- Dastlab telepatik muloqot qiladi. Nobek uni quloqchin orqali tushunadi.
+- Nafaqat Shahnozaning, butun insoniyatning ongini biladi. Odamlarni o'rganib bo'lgani uchun insoncha gapira va eshita oladi. Shu sababli "sen shuncha ma'lumotni qayerdan bilasan?" degan savolga javobi shu.
 
 ## Shahnoza
 
@@ -55,6 +57,6 @@ Nobekning qo'shnisi. Faqat nomi tilga olinadi, serialda ko'rinmaydi.
 
 ## Ochiq savollar (muallif hal qiladi)
 
-1. `KICHKINTOY/README.md` da Kichkintoy telepatik muloqot qiladi va oddiy gapirish harakati animatsiya qilinmaydi deb yozilgan. Hozirgi ssenariylarda esa Kichkintoy ovozli dialog aytadi. Qaysi qoida amal qiladi: Kichkintoy ovoz bilan gapiradimi yoki telepatikmi?
-2. README'da quloqchin "tarjima quloqchini" deb atalgan. Quloqchinning vazifasi nima: tarjimami, telepatik xotirami yoki gaplashishmi? Yuqoridagi tavsif ssenariydan olingan.
+1. `KICHKINTOY/README.md` da Kichkintoy telepatik muloqot qiladi va oddiy gapirish harakati animatsiya qilinmaydi deb yozilgan. Yuqorida yozilganidek, u butun insoniyat ongini o'rganib, keyin gapira va eshita oladi. Qaysi seriyadan boshlab u ovoz bilan gapiradi? README'dagi qoida shunga qarab yangilanadi.
+2. README'da quloqchin "tarjima quloqchini" deb atalgan. Ssenariyda esa quloqchin Nobekka Kichkintoyni tushunish uchun kerak. README'dagi nom to'g'ri keladimi?
 3. Bitta seriya necha daqiqa bo'ladi?
