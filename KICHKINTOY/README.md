@@ -10,7 +10,7 @@ KICHKINTOY follows Nobek and a small extraterrestrial visitor through humorous, 
 
 - Preserve the established visual identity of Nobek and Kichkintoy.
 - Keep character faces, proportions, clothing, and key props consistent between shots.
-- Kichkintoy communicates telepathically; do not animate ordinary spoken mouth movement unless a scene explicitly requires it.
+- Kichkintoy communicates telepathically in the early episodes. From episode three, starting with the supercomputer build, he has learned human minds and speaks and hears like a person; animate spoken mouth movement from that point.
 - Keep the translation earpiece in Nobek's ear when the scene continuity requires it.
 - Maintain the established cinematic, photorealistic science-fiction comedy tone.
 - Record changes to canon and approve them before applying them to later episodes.
