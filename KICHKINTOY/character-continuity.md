@@ -60,4 +60,3 @@ Nobekning qo'shnisi. Faqat nomi tilga olinadi, serialda ko'rinmaydi.
 ## Ochiq savollar (muallif hal qiladi)
 
 1. README'da quloqchin "tarjima quloqchini" deb atalgan. Ssenariyda esa quloqchin Nobekka Kichkintoyni tushunish uchun kerak. README'dagi nom to'g'ri keladimi?
-2. Bitta seriya necha daqiqa bo'ladi?

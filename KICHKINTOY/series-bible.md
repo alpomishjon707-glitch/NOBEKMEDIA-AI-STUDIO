@@ -11,7 +11,7 @@ Bu hujjat serialning asosiy qoidalarini va holatini saqlaydi. Yangi seriya ustid
 - **Janr:** fantastika va komediya
 - **Format:** har seriya sakkizta klipdan iborat, har klip sakkiz soniya (Google Flow'da yaratiladi)
 - **Taxminiy hajm:** o'n besh-yigirma seriya; davomi YouTube tomoshabinlarining fikriga qarab belgilanadi
-- **Ochiq savol:** bitta seriya necha daqiqa bo'lishi hali belgilanmagan
+- **Seriya uzunligi:** hozircha to'rt-besh daqiqa. Maqsad YouTube uchun kamida sakkiz daqiqa, lekin Flow bepul tarifida bunchalik uzun yaratish qiyin: bir seriyaga besh-olti kun ketadi va video past sifatda chiqadi
 
 ## Asosiy g'oya
 
